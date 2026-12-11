@@ -1,0 +1,13 @@
+{
+  "name": "claudeasy",
+  "description": "免登录查询 claudeasy.com 的资料：开号注册、KYC、家宽 IP、封号申诉、Apple 退款、Claude Code 代理等，回答附出处和核对日期",
+  "version": "1.0.0",
+  "author": {
+    "name": "Claudeasy",
+    "url": "https://claudeasy.com"
+  },
+  "homepage": "https://claudeasy.com",
+  "repository": "https://github.com/Pluviobyte/claudeasy",
+  "license": "CC-BY-NC-SA-4.0",
+  "keywords": ["claude", "china", "kyc", "ban", "appeal", "claude-code"]
+}

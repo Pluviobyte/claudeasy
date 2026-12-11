@@ -195,6 +195,8 @@ X 上流传着一个自查办法：不用等弹窗，在浏览器里打开一个
 
 来源：[Why do I need to verify my phone number?](https://support.claude.com/en/articles/8287232-why-do-i-need-to-verify-my-phone-number)。官方没有写会不会比对访问 IP 和号码归属地，稳妥起见，两者保持在同一个国家。
 
+同一篇里，官方还写着“所有新用户都要验证手机号，没有办法跳过”（We require phone verification for all new users）。我们的实测不一样：用老 Google 邮箱，在纯家宽（或等同家宽的境外流量卡）加干净环境下注册，注册和首次登录全程都没有弹手机号验证，见[开号两步法](open-account.md#two-steps)。所以我们把弹不弹这一步，当成环境干不干净的信号。
+
 很多人图省事，花几块钱在公开接码网站上拿一个号码，当时也收到了验证码，结果一订阅，或者用了两三天，就弹出二次验证，甚至直接被封。公开接码池的号段早就被批量用过，出事只是时间问题。
 
 <a id="c-device"></a>

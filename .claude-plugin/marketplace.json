@@ -1,0 +1,15 @@
+{
+  "name": "claudeasy",
+  "description": "Claudeasy：国内用户使用 Claude 的攻略资料（开号、订阅、环境、防封、封号自救）",
+  "owner": {
+    "name": "Claudeasy",
+    "url": "https://claudeasy.com"
+  },
+  "plugins": [
+    {
+      "name": "claudeasy",
+      "source": "./",
+      "description": "免登录查询 claudeasy.com 的资料：开号注册、KYC、家宽 IP、封号申诉、Apple 退款、Claude Code 代理等，回答附出处和核对日期"
+    }
+  ]
+}

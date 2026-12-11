@@ -95,4 +95,4 @@ Claude 订阅制按 **5 小时滚动窗口** 计算用量，消耗的大头往�
 
 ## 六、让 Claude Code 直接查 Claudeasy
 
-报错、限额、KYC 这类问题，可以让 Claude Code 自己来查 Claudeasy，再附上来源链接回答你。[登录后接入 MCP 知识库](https://claudeasy.com/mcp)，生成一把个人密钥，在终端里运行一行命令就接好了。
+报错、限额、KYC 这类问题，可以让 Claude Code 自己来查 Claudeasy，再附上来源链接回答你。[登录后接入 MCP 知识库](https://claudeasy.com/mcp)，生成一把个人密钥，在终端里运行一行命令就接好了。不想登录的话，也可以[装 Claudeasy 的 Skill](https://claudeasy.com/mcp#skill)，它读的是 GitHub 上的公开资料。

@@ -99,7 +99,37 @@
 我的问题：注册的时候要求验证手机号，怎么办？
 ```
 
-经常要查的，可以在网站上[接入 MCP 知识库](https://claudeasy.com/mcp)，登录后生成一把个人密钥就能用。
+### 装成 Skill（免登录）
+
+装好之后，问到开号、KYC、封号、申诉这类问题，Agent 会自己来查这里的资料，回答附 claudeasy.com 的出处和核对日期。
+
+**Claude Code**：在会话里输入
+
+```text
+/plugin marketplace add Pluviobyte/claudeasy
+/plugin install claudeasy@claudeasy
+```
+
+也可以直接输入 `/claudeasy:claudeasy 你的问题`。资料更新后，用 `/plugin marketplace update claudeasy` 拉最新的。
+
+**Codex、Cursor 等其他 Agent**：只需要一个文件 [skills/claudeasy/SKILL.md](skills/claudeasy/SKILL.md)，放进对应的 skills 目录：
+
+```bash
+# Codex
+mkdir -p ~/.agents/skills/claudeasy && curl -sL https://raw.githubusercontent.com/Pluviobyte/claudeasy/main/skills/claudeasy/SKILL.md -o ~/.agents/skills/claudeasy/SKILL.md
+
+# Cursor（放在项目里）
+mkdir -p .cursor/skills/claudeasy && curl -sL https://raw.githubusercontent.com/Pluviobyte/claudeasy/main/skills/claudeasy/SKILL.md -o .cursor/skills/claudeasy/SKILL.md
+
+# Claude Code 不用插件也行
+mkdir -p ~/.claude/skills/claudeasy && curl -sL https://raw.githubusercontent.com/Pluviobyte/claudeasy/main/skills/claudeasy/SKILL.md -o ~/.claude/skills/claudeasy/SKILL.md
+```
+
+Skill 每次都在线读这个仓库里的文档，不用登录，也不会把你的问题发给 Claudeasy。
+
+### 接入 MCP 知识库（要登录）
+
+经常要查的，也可以在网站上[接入 MCP 知识库](https://claudeasy.com/mcp)，登录后生成一把个人密钥就能用。它和网站实时同步，按小节检索，比 Skill 读整篇文档省上下文。
 
 ## 资料从哪来
 
@@ -114,6 +144,8 @@
 ```text
 claudeasy/
 ├── AGENTS.md        给 Agent 看的：怎么查、怎么答、哪些事不能替你做
+├── skills/claudeasy/ 免登录的 Skill，装进 Claude Code、Codex、Cursor
+├── .claude-plugin/  Claude Code 插件市场的配置
 ├── docs/
 │   ├── start/       入门
 │   ├── account/     开号与订阅
