@@ -23,7 +23,7 @@
 
 **怎么开**：在代理客户端的设置里找到“TUN 模式”的开关，有的客户端叫“虚拟网卡模式”或“增强模式”。第一次打开一般要输入系统密码，安装一个系统服务。
 
-**怎么确认生效**：新开一个终端窗口，不设置任何代理环境变量，运行 `curl -s https://ipinfo.io/json`。返回的 IP 和浏览器里打开 [ip.net.coffee/claude](https://ip.net.coffee/claude/) 看到的出口 IP 一样，就是生效了。
+**怎么确认生效**：新开一个终端窗口，不设置任何代理环境变量，运行 `curl -s https://ipinfo.io/json`。返回的 IP 和浏览器里打开 [ipqc.cc/claude](https://ipqc.cc/claude) 看到的出口 IP 一样，就是生效了。
 
 <a id="ipv6"></a>
 

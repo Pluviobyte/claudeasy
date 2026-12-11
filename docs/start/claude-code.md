@@ -46,7 +46,7 @@ curl -6 -s --max-time 4 https://ifconfig.co/json || echo "IPv6 已禁用或未�
 > [!CAUTION]
 > **致命排查点：把输出和浏览器对比**
 >
-> 在浏览器里打开 [ip.net.coffee/claude](https://ip.net.coffee/claude/)。如果终端输出的 `ip`、`org`（ASN 归属）和页面上显示的出口 IP、运营商**不是同一个地址**，请立刻停止登录 Claude Code！这说明你的 TUN 接管没有覆盖终端，或者 shell 里残留了旧的 `HTTP_PROXY` / `ALL_PROXY` 环境变量。
+> 在浏览器里打开 [ipqc.cc/claude](https://ipqc.cc/claude)。如果终端输出的 `ip`、`org`（ASN 归属）和页面上显示的出口 IP、运营商**不是同一个地址**，请立刻停止登录 Claude Code！这说明你的 TUN 接管没有覆盖终端，或者 shell 里残留了旧的 `HTTP_PROXY` / `ALL_PROXY` 环境变量。
 
 ## 三、CLAUDE.md 黄金模板：让 Claude 少走弯路、少烧 Token
 
